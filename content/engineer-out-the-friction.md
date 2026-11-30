@@ -1,5 +1,6 @@
 ---
 title: Engineer out the friction instead of persuading people
+date: 2026-11-29
 tags: [friction, management, ai]
 ---
 

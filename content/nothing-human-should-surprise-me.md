@@ -1,5 +1,6 @@
 ---
 title: Nothing human should surprise me
+date: 2026-11-29
 tags: [people, patience, philosophy]
 ---
 

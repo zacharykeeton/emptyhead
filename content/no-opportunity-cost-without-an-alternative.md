@@ -1,5 +1,6 @@
 ---
 title: No opportunity cost without a known alternative
+date: 2026-11-29
 tags: [time, purpose, philosophy]
 ---
 

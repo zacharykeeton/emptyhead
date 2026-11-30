@@ -1,5 +1,6 @@
 ---
 title: The truck is coming
+date: 2026-11-30
 tags: [productivity, deadlines, urgency, focus]
 ---
 

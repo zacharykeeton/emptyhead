@@ -1,5 +1,6 @@
 ---
 title: Inside Out journaling
+date: 2026-11-30
 tags: [journaling, templates, emotions]
 ---
 

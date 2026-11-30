@@ -1,5 +1,6 @@
 ---
 title: One more nibble
+date: 2026-11-30
 tags: [attention, behavior-design, habits]
 ---
 

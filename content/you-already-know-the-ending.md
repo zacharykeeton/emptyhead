@@ -1,5 +1,6 @@
 ---
 title: You already know the ending
+date: 2026-11-30
 tags: [journaling, writing, memory]
 ---
 

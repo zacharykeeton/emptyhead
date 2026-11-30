@@ -1,5 +1,6 @@
 ---
 title: Predict your fears
+date: 2026-11-30
 tags: [journaling, fear, predictions]
 ---
 

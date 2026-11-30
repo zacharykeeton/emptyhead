@@ -1,5 +1,6 @@
 ---
 title: Close enough beats complete
+date: 2026-11-29
 tags: [habits, fitness, friction, ai]
 ---
 

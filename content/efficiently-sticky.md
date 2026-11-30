@@ -1,5 +1,6 @@
 ---
 title: Efficiently sticky
+date: 2026-11-29
 tags: [teaching, ai, careers]
 ---
 

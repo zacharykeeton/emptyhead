@@ -1,5 +1,6 @@
 ---
 title: A personal definition of done
+date: 2026-11-29
 tags: [habits, behavior-design, goals]
 ---
 

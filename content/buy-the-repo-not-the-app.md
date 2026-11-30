@@ -1,5 +1,6 @@
 ---
 title: Buy the repo, not the app
+date: 2026-11-29
 tags: [software, ai, business]
 ---
 

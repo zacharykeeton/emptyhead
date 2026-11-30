@@ -1,5 +1,6 @@
 ---
 title: Lead with your mistakes
+date: 2026-11-30
 tags: [teaching, mistakes, humility, management]
 ---
 

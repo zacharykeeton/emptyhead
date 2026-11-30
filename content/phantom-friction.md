@@ -1,5 +1,6 @@
 ---
 title: Phantom friction
+date: 2026-11-29
 tags: [friction, behavior-design, publishing]
 ---
 

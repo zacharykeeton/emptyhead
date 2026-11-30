@@ -1,5 +1,6 @@
 ---
 title: Fake trucks
+date: 2026-11-30
 tags: [productivity, deadlines, motivation, accountability]
 ---
 

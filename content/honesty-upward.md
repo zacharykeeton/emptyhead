@@ -1,5 +1,6 @@
 ---
 title: Honesty upward
+date: 2026-11-30
 tags: [management, trust, mistakes]
 ---
 
